@@ -8,6 +8,7 @@
 #include <Geode/ui/TextInput.hpp>
 #include <Geode/loader/ModSettingsManager.hpp>
 #include <fmt/core.h>
+#include <fmt/ranges.h> // fmt::join (fmt 12)
 #include <string>
 #include <Archipelago.h>
 #include "APUtils.hpp"
