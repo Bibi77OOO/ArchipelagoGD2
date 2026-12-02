@@ -56,7 +56,7 @@ class $modify(APLoadingLayer, LoadingLayer) {
             this->addChild(apLabel);
             for (auto& hook : Mod::get()->getHooks()) {
                 if (hook->isEnabled() && !(hook->getDisplayName() == "LoadingLayer::init")){
-                    hook->disable();
+                    (void)hook->disable();
                 }
                 if ( // enable back the menu hooks so we can connect
                 hook->getDisplayName() == "ConnectPopup::onConnect" || 
@@ -66,7 +66,7 @@ class $modify(APLoadingLayer, LoadingLayer) {
                 hook->getDisplayName() == "MenuLayer::debug" ||
                 hook->getDisplayName() == "MenuLayer::debug2"
                 ) {
-                    hook->enable();
+                    (void)hook->enable();
                 }
             }
             geode::log::debug("Finished disabling hooks");
