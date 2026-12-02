@@ -1,3 +1,8 @@
+# v1.0.0-beta.2
+- Update to Geometry Dash 2.2091 and Geode v6.1.0
+- Adapt PlayLayer::init hook to the new signature (useReplay removed)
+- Adapt save backup code to Geode v6 paths (asp::fs)
+
 # v1.0.0-beta.1
 - Revamp APWorld (Update to Archipelago 0.6.7)
 - Fix crash by reentering the shop once you bought an item
