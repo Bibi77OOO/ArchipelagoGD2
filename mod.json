@@ -1,12 +1,12 @@
 {
-	"geode": "5.7.1",
+	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2081",
-		"mac": "2.2081",
-		"android": "2.2081",
-		"ios": "2.2081"
+		"win": "2.2091",
+		"mac": "2.2091",
+		"android": "2.2091",
+		"ios": "2.2091"
 	},
-	"version": "v1.0.0-beta.1",
+	"version": "v1.0.0-beta.2",
 	"id": "1257plays.archipelagogd",
 	"name": "ArchipelagoGD",
 	"developers": ["1257Plays", "ericg"],
@@ -30,7 +30,7 @@
 		}
 	},
 	"dependencies": {
-		"geode.node-ids": ">=1.18.0"
+		"geode.node-ids": ">=1.24.0"
 	},
 	"incompatibilities": {
 		"km7dev.gdps-switcher": {
