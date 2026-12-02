@@ -1,0 +1,32 @@
+name: Publish Windows build to branch
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish.yml']
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: geode-build-win
+          run-id: 46941067838
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: out
+      - name: Push build to build-output branch
+        run: |
+          ls -laR out
+          cd out
+          git init -b build-output
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -m "Windows build of ArchipelagoGD for GD 2.2091"
+          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" build-output
